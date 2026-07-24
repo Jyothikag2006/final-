@@ -1,0 +1,81 @@
+<div class="container py-5" *ngIf="product">
+
+  <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+
+    <div class="row g-0">
+
+      <!-- Image Section -->
+      <div class="col-lg-6">
+        <img
+          [src]="product.image"
+          [alt]="product.name"
+          class="img-fluid h-100 w-100 recipe-img">
+      </div>
+
+      <!-- Details Section -->
+      <div class="col-lg-6">
+        <div class="card-body p-4">
+
+          <h1 class="fw-bold mb-3">{{product.name}}</h1>
+
+          <div class="mb-3">
+            <span class="badge bg-success me-2">
+              ⭐ {{product.rating}}
+            </span>
+
+            <span class="badge bg-primary me-2">
+              {{product.cuisine}}
+            </span>
+
+            <span class="badge bg-warning text-dark">
+              {{product.difficulty}}
+            </span>
+          </div>
+
+          <hr>
+
+          <div class="row text-center mb-4">
+            <div class="col">
+              <h5>{{product.prepTimeMinutes}}</h5>
+              <small>Prep Time</small>
+            </div>
+
+            <div class="col">
+              <h5>{{product.cookTimeMinutes}}</h5>
+              <small>Cook Time</small>
+            </div>
+
+            <div class="col">
+              <h5>{{product.servings}}</h5>
+              <small>Servings</small>
+            </div>
+          </div>
+
+          <h4 class="mb-3">Ingredients</h4>
+
+          <ul class="list-group mb-4">
+            <li
+              class="list-group-item"
+              *ngFor="let item of product.ingredients">
+              {{item}}
+            </li>
+          </ul>
+
+          <h4 class="mb-3">Instructions</h4>
+
+          <ol class="list-group list-group-numbered">
+            <li
+              class="list-group-item"
+              *ngFor="let step of product.instructions">
+              {{step}}
+            </li>
+          </ol>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

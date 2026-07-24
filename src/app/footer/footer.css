@@ -1,0 +1,22 @@
+.footer-card {
+  background: linear-gradient(135deg, #095181, #13c910);
+  color: white;
+  text-align: center;
+  padding: 0rem;
+  border-radius: 15px;
+}
+
+.footer-card h3 {
+  margin-bottom: 1rem;
+}
+
+.footer-card .social-icons {
+  margin: 1 rem 0;
+}
+
+.footer-card .social-icons a {
+  color: white;
+  font-size: 1.8rem;
+  margin: 0 10px;
+}
+

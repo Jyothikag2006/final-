@@ -1,0 +1,8 @@
+<div class="card mt-5" style="width: 18rem;">
+  <img src="{{product.image}}" class="card-img-top" alt="...">
+  <div class="card-body p-5">
+    <h5 class="card-title">{{product.title}}</h5>
+    <p class="card-text"> {{product.description}}</p>
+    <a [routerLink]="['/detail',product.id]" class="btn btn-primary">GET RECIPE</a>
+  </div>
+</div>
